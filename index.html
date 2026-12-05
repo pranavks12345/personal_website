@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pranav Kumarsubha - Portfolio</title>
+    <meta name="description" content="Portfolio of Pranav Kumarsubha: agentic AI, machine learning, and data engineering projects.">
     <style>
         * {
             margin: 0;
@@ -283,6 +284,13 @@
             background-repeat: no-repeat;
         }
 
+
+        .project-image.tapeout { background: linear-gradient(135deg, rgba(16, 185, 129, 0.9), rgba(14, 165, 233, 0.9)); }
+        .project-image.study-buddy { background: linear-gradient(135deg, rgba(245, 158, 11, 0.9), rgba(239, 68, 68, 0.9)); }
+        .project-image.churn { background: linear-gradient(135deg, rgba(20, 184, 166, 0.9), rgba(99, 102, 241, 0.9)); }
+        .project-image.rag { background: linear-gradient(135deg, rgba(99, 102, 241, 0.9), rgba(236, 72, 153, 0.9)); }
+        .project-image.image-proc { background: linear-gradient(135deg, rgba(34, 197, 94, 0.9), rgba(59, 130, 246, 0.9)); }
+        .project-image.chess-ai { background: linear-gradient(135deg, rgba(71, 85, 105, 0.95), rgba(30, 41, 59, 0.95)); }
         .project-image.career-intel {
             background: linear-gradient(135deg, rgba(139, 92, 246, 0.9), rgba(59, 130, 246, 0.9)),
                         url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100"><circle cx="50" cy="50" r="15" fill="white" opacity="0.8"/><circle cx="100" cy="30" r="12" fill="white" opacity="0.7"/><circle cx="150" cy="50" r="15" fill="white" opacity="0.8"/><circle cx="100" cy="70" r="12" fill="white" opacity="0.7"/><line x1="50" y1="50" x2="100" y2="30" stroke="white" stroke-width="2" opacity="0.6"/><line x1="100" y1="30" x2="150" y2="50" stroke="white" stroke-width="2" opacity="0.6"/><line x1="150" y1="50" x2="100" y2="70" stroke="white" stroke-width="2" opacity="0.6"/><line x1="100" y1="70" x2="50" y2="50" stroke="white" stroke-width="2" opacity="0.6"/><text x="100" y="52" fill="white" font-family="Arial" font-size="16" text-anchor="middle" opacity="0.9">AI</text></svg>');
@@ -493,6 +501,7 @@
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
+<li><a href="resume.pdf" target="_blank" rel="noopener">Resume</a></li>
             </ul>
         </div>
     </nav>
@@ -650,215 +659,300 @@
     </section>
 
     <section id="projects" class="fade-in">
-        <div class="section-header">
-            <h2>Featured Projects</h2>
-            <p>Some of my recent work</p>
-        </div>
-        
-        <div class="projects-grid">
-            <div class="project-card">
-                <div class="project-image career-intel">
-                    <span class="featured-badge">New</span>
-                    <div class="project-overlay">
-                        <div class="project-links">
-                            <a href="https://github.com/pranavks12345/career-intel" target="_blank">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">Career Intel - AI Interview Coach</h3>
-                    <p class="project-description">
-                        Built agentic AI system with Planner-Executor-Critic-Synthesizer architecture coordinating 5 specialist agents. 
-                        Developed ML scoring pipeline with 60+ engineered features and stacked ensemble (XGBoost, LightGBM) achieving 0.90 R². 
-                        Created multi-source data pipeline from Reddit, HuggingFace, and LLM-bootstrapped generation.
-                    </p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">FastAPI</span>
-                        <span class="tech-tag">React</span>
-                        <span class="tech-tag">XGBoost</span>
-                        <span class="tech-tag">Claude API</span>
-                        <span class="tech-tag">WebSocket</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-image social-pulse">
-                    <span class="featured-badge">New</span>
-                    <div class="project-overlay">
-                        <div class="project-links">
-                            <a href="https://github.com/pranavks12345/social-pulse" target="_blank">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">Social Pulse - Real-Time Analytics</h3>
-                    <p class="project-description">
-                        Engineered real-time social media analytics pipeline processing Reddit/HackerNews posts using Kafka streaming, 
-                        NLP sentiment analysis, and dbt transformations. Built FastAPI/WebSocket API and Streamlit dashboard, 
-                        containerized with Docker and AWS-ready via Terraform.
-                    </p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Kafka</span>
-                        <span class="tech-tag">PostgreSQL</span>
-                        <span class="tech-tag">dbt</span>
-                        <span class="tech-tag">Streamlit</span>
-                        <span class="tech-tag">Docker</span>
-                        <span class="tech-tag">Terraform</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-image financial-kg">
-                    <div class="project-overlay">
-                        <div class="project-links">
-                            <a href="https://github.com/pranavks12345/financial-ner-system" target="_blank">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">Financial News Knowledge Graph System</h3>
-                    <p class="project-description">
-                        Built a comprehensive financial intelligence system processing 15,000+ articles with 95%+ accuracy 
-                        and F1-score of 0.91. Combined fine-tuned FinBERT with LLM validation, deployed on Neo4j with 
-                        interactive React dashboard for market trend analysis.
-                    </p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">FinBERT</span>
-                        <span class="tech-tag">Neo4j</span>
-                        <span class="tech-tag">React</span>
-                        <span class="tech-tag">LangChain</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-image myedmaster">
-                    <div class="project-overlay">
-                        <div class="project-links">
-                            <span style="color: white; padding: 0.5rem 1rem; border: 1px solid white; border-radius: 5px;">Private Repository</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">MyEdMaster AI Platform</h3>
-                    <p class="project-description">
-                        Developed a multi-agent RAG workflow using FAISS and transformer embeddings to generate grounded responses, 
-                        reducing hallucinations by 35%. Optimized chunking, embeddings, and ranking heuristics across 3k+ clinical 
-                        queries to improve retrieval accuracy and multi-turn consistency.
-                    </p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">FAISS</span>
-                        <span class="tech-tag">LangChain</span>
-                        <span class="tech-tag">Transformers</span>
-                        <span class="tech-tag">RAG</span>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="project-card">
-                <div class="project-image chess-ai">
-                    <div class="project-overlay">
-                        <div class="project-links">
-                            <a href="https://github.com/pranavks12345/Chess-AI-Coach" target="_blank">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">Chess AI Coach</h3>
-                    <p class="project-description">
-                        Engineered an intelligent chess coaching system using Python, Scikit-Learn, and clustering algorithms 
-                        to analyze 500+ games. Provides actionable insights on player performance, opening strategies, 
-                        and identifies weaknesses in tactics and endgames.
-                    </p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Scikit-Learn</span>
-                        <span class="tech-tag">Data Analysis</span>
-                        <span class="tech-tag">Machine Learning</span>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="project-card">
-                <div class="project-image chess-predictor">
-                    <div class="project-overlay">
-                        <div class="project-links">
-                            <a href="https://github.com/pranavks12345/Chess_project" target="_blank">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">World Chess Championship Predictor</h3>
-                    <p class="project-description">
-                        Developed predictive models using decision tree algorithms to forecast Chess World Championship 
-                        outcomes. Applied feature engineering and model optimization on player statistics and historical 
-                        match data to identify critical success factors and predict future champions.
-                    </p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Pandas</span>
-                        <span class="tech-tag">Decision Trees</span>
-                        <span class="tech-tag">Predictive Analytics</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-image doordash">
-                    <div class="project-overlay">
-                        <div class="project-links">
-                            <a href="https://github.com/pranavks12345/DoordashProject" target="_blank">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">DoorDash Market Analysis</h3>
-                    <p class="project-description">
-                        Built regression models on 18K+ DoorDash orders achieving less than 12.5% delivery time prediction error. 
-                        Uncovered insights on tipping patterns, delivery efficiency, and peak delay optimization using 
-                        Seaborn visualizations and statistical analysis.
-                    </p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Regression</span>
-                        <span class="tech-tag">Seaborn</span>
-                        <span class="tech-tag">Statistical Analysis</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-image music-industry">
-                    <div class="project-overlay">
-                        <div class="project-links">
-                            <a href="https://github.com/pranavks12345/Music-Industry-Plant-Project" target="_blank">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">Music Industry Plant Analysis</h3>
-                    <p class="project-description">
-                        Investigated claims about "industry plants" in music using Spotify metadata analysis. 
-                        Compared artist growth patterns, streaming metrics, and promotional strategies to identify 
-                        authentic versus artificially promoted artists through data-driven insights.
-                    </p>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Spotify API</span>
-                        <span class="tech-tag">Data Analysis</span>
-                        <span class="tech-tag">Pandas</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="contact fade-in">
+<div class="section-header">
+<h2>Featured Projects</h2>
+<p>Some of my recent work</p>
+</div>
+<div class="projects-grid">
+<div class="project-card">
+<div class="project-image tapeout">
+<div class="project-overlay">
+<div class="project-links">
+<a href="https://github.com/pranavks12345/tapeout-ai" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div>
+</div>
+<div class="project-content">
+<h3 class="project-title">TapeOut AI - Chip Design Automation</h3>
+<p class="project-description">
+Co-founded a multi-agent system that automates chip design workflows, covering RTL intake, OpenLane physical design, and DRC/LVS and timing checks.
+</p>
+<div class="tech-stack">
+<span class="tech-tag">Agentic AI</span>
+<span class="tech-tag">Multi-Agent Systems</span>
+<span class="tech-tag">OpenLane</span>
+<span class="tech-tag">Chip Design</span>
+</div>
+</div>
+</div>
+<div class="project-card">
+<div class="project-image career-intel">
+<span class="featured-badge">New</span>
+<div class="project-overlay">
+<div class="project-links">
+<a href="https://github.com/pranavks12345/career-intel" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div>
+</div>
+<div class="project-content">
+<h3 class="project-title">Career Intel - AI Interview Coach</h3>
+<p class="project-description">
+Built agentic AI system with Planner-Executor-Critic-Synthesizer architecture coordinating 5 specialist agents. Developed ML scoring pipeline with 60+ engineered features and stacked ensemble (XGBoost, LightGBM) achieving 0.90 R². Created multi-source data pipeline from Reddit, HuggingFace, and LLM-bootstrapped generation.
+</p>
+<div class="tech-stack">
+<span class="tech-tag">Python</span>
+<span class="tech-tag">FastAPI</span>
+<span class="tech-tag">React</span>
+<span class="tech-tag">XGBoost</span>
+<span class="tech-tag">Claude API</span>
+<span class="tech-tag">WebSocket</span>
+</div>
+</div>
+</div>
+<div class="project-card">
+<div class="project-image social-pulse">
+<span class="featured-badge">New</span>
+<div class="project-overlay">
+<div class="project-links">
+<a href="https://github.com/pranavks12345/social-pulse" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div>
+</div>
+<div class="project-content">
+<h3 class="project-title">Social Pulse - Real-Time Analytics</h3>
+<p class="project-description">
+Real-time social media analytics pipeline that streams Reddit and Hacker News posts through Kafka, scores them with NLP sentiment and topic models, and models the results with dbt. Includes a FastAPI/WebSocket API and Streamlit dashboard, containerized with Docker and deployable to AWS with Terraform.
+</p>
+<div class="tech-stack">
+<span class="tech-tag">Kafka</span>
+<span class="tech-tag">PostgreSQL</span>
+<span class="tech-tag">dbt</span>
+<span class="tech-tag">Streamlit</span>
+<span class="tech-tag">Docker</span>
+<span class="tech-tag">Terraform</span>
+</div>
+</div>
+</div>
+<div class="project-card">
+<div class="project-image financial-kg">
+<div class="project-overlay">
+<div class="project-links">
+<a href="https://github.com/pranavks12345/financial-ner-system" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div>
+</div>
+<div class="project-content">
+<h3 class="project-title">Financial News Knowledge Graph</h3>
+<p class="project-description">
+Built a financial intelligence system processing 15,000+ articles with 95%+ accuracy and F1-score of 0.91. Combined fine-tuned FinBERT with LLM validation, deployed on Neo4j with an interactive dashboard for market trend analysis.
+</p>
+<div class="tech-stack">
+<span class="tech-tag">Python</span>
+<span class="tech-tag">FinBERT</span>
+<span class="tech-tag">Neo4j</span>
+<span class="tech-tag">React</span>
+<span class="tech-tag">LangChain</span>
+</div>
+</div>
+</div>
+<div class="project-card">
+<div class="project-image study-buddy">
+<div class="project-overlay">
+<div class="project-links">
+<a href="https://github.com/pranavks12345/ai-study-buddy" target="_blank" rel="noopener">GitHub</a><a href="https://ai-study-buddy-pi.vercel.app" target="_blank" rel="noopener">Live Demo</a>
+</div>
+</div>
+</div>
+<div class="project-content">
+<h3 class="project-title">Study Buddy</h3>
+<p class="project-description">
+Study tracker with a focus timer, quizzes with explanations, daily goals, streaks, and progress analytics. Runs entirely in the browser.
+</p>
+<div class="tech-stack">
+<span class="tech-tag">React</span>
+<span class="tech-tag">JavaScript</span>
+<span class="tech-tag">Local Storage</span>
+<span class="tech-tag">UX Design</span>
+</div>
+</div>
+</div>
+<div class="project-card">
+<div class="project-image churn">
+<div class="project-overlay">
+<div class="project-links">
+<a href="https://github.com/pranavks12345/customer_churn_exploration_ml" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div>
+</div>
+<div class="project-content">
+<h3 class="project-title">Customer Churn Prediction</h3>
+<p class="project-description">
+Compared six classification models on telecom churn data. The saved model reaches 0.84 ROC-AUC and catches about 75% of churning customers at a 0.45 decision threshold. Contract type and tenure are the strongest drivers.
+</p>
+<div class="tech-stack">
+<span class="tech-tag">Python</span>
+<span class="tech-tag">scikit-learn</span>
+<span class="tech-tag">Pandas</span>
+<span class="tech-tag">Jupyter</span>
+</div>
+</div>
+</div>
+<div class="project-card">
+<div class="project-image rag">
+<div class="project-overlay">
+<div class="project-links">
+<a href="https://github.com/pranavks12345/Langchain_documentation_helper" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div>
+</div>
+<div class="project-content">
+<h3 class="project-title">LangChain Documentation Helper</h3>
+<p class="project-description">
+Retrieval-augmented generation pipeline: chunks and embeds a document, stores vectors in Pinecone, and answers questions with the retrieved context.
+</p>
+<div class="tech-stack">
+<span class="tech-tag">LangChain</span>
+<span class="tech-tag">Pinecone</span>
+<span class="tech-tag">OpenAI</span>
+<span class="tech-tag">RAG</span>
+</div>
+</div>
+</div>
+<div class="project-card">
+<div class="project-image image-proc">
+<div class="project-overlay">
+<div class="project-links">
+<a href="https://github.com/pranavks12345/Image-Processing-App" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div>
+</div>
+<div class="project-content">
+<h3 class="project-title">Image Processing App</h3>
+<p class="project-description">
+Pixel-level image toolkit written from scratch in NumPy: transforms, green-screen compositing, sticker overlays, and a k-nearest-neighbors image classifier.
+</p>
+<div class="tech-stack">
+<span class="tech-tag">Python</span>
+<span class="tech-tag">NumPy</span>
+<span class="tech-tag">Pillow</span>
+<span class="tech-tag">k-NN</span>
+</div>
+</div>
+</div>
+<div class="project-card">
+<div class="project-image chess-ai">
+<div class="project-overlay">
+<div class="project-links">
+<a href="https://github.com/pranavks12345/Chess-AI-Coach" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div>
+</div>
+<div class="project-content">
+<h3 class="project-title">Chess AI Coach</h3>
+<p class="project-description">
+Early-stage project that replays chess games, runs Stockfish analysis, and pulls player data from chess.com. Phase-based coaching for openings, middlegames, and endgames is the next step.
+</p>
+<div class="tech-stack">
+<span class="tech-tag">python-chess</span>
+<span class="tech-tag">Stockfish</span>
+<span class="tech-tag">chess.com API</span>
+</div>
+</div>
+</div>
+</div>
+<div class="section-header" style="margin-top: 5rem;">
+<h2>More Projects</h2>
+<p>Earlier coursework and experiments</p>
+</div>
+<div class="projects-grid">
+<div class="project-card">
+<div class="project-image myedmaster">
+<div class="project-overlay">
+<div class="project-links">
+<span style="color: white; padding: 0.5rem 1rem; border: 1px solid white; border-radius: 5px;">Private Repository</span>
+</div>
+</div>
+</div>
+<div class="project-content">
+<h3 class="project-title">MyEdMaster AI Platform</h3>
+<p class="project-description">
+Developed a multi-agent RAG workflow using FAISS and transformer embeddings to generate grounded responses, reducing hallucinations by 35%. Optimized chunking, embeddings, and ranking heuristics across 3k+ clinical queries to improve retrieval accuracy and multi-turn consistency.
+</p>
+<div class="tech-stack">
+<span class="tech-tag">Python</span>
+<span class="tech-tag">FAISS</span>
+<span class="tech-tag">LangChain</span>
+<span class="tech-tag">Transformers</span>
+<span class="tech-tag">RAG</span>
+</div>
+</div>
+</div>
+<div class="project-card">
+<div class="project-image chess-predictor">
+<div class="project-overlay">
+<div class="project-links">
+<a href="https://github.com/pranavks12345/Chess_project" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div>
+</div>
+<div class="project-content">
+<h3 class="project-title">World Chess Championship Predictor</h3>
+<p class="project-description">
+Developed predictive models using decision tree algorithms to forecast Chess World Championship outcomes. Applied feature engineering and model optimization on player statistics and historical match data.
+</p>
+<div class="tech-stack">
+<span class="tech-tag">Python</span>
+<span class="tech-tag">Pandas</span>
+<span class="tech-tag">Decision Trees</span>
+<span class="tech-tag">Predictive Analytics</span>
+</div>
+</div>
+</div>
+<div class="project-card">
+<div class="project-image doordash">
+<div class="project-overlay">
+<div class="project-links">
+<a href="https://github.com/pranavks12345/DoordashProject" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div>
+</div>
+<div class="project-content">
+<h3 class="project-title">DoorDash Market Analysis</h3>
+<p class="project-description">
+Built regression models on 18K+ DoorDash orders achieving less than 12.5% delivery time prediction error. Uncovered insights on tipping patterns, delivery efficiency, and peak delay optimization using Seaborn visualizations and statistical analysis.
+</p>
+<div class="tech-stack">
+<span class="tech-tag">Python</span>
+<span class="tech-tag">Regression</span>
+<span class="tech-tag">Seaborn</span>
+<span class="tech-tag">Statistical Analysis</span>
+</div>
+</div>
+</div>
+<div class="project-card">
+<div class="project-image music-industry">
+<div class="project-overlay">
+<div class="project-links">
+<a href="https://github.com/pranavks12345/Music-Industry-Plant-Project" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div>
+</div>
+<div class="project-content">
+<h3 class="project-title">Music Industry Plant Analysis</h3>
+<p class="project-description">
+Investigated claims about "industry plants" in music using Spotify metadata analysis. Compared artist growth patterns, streaming metrics, and promotional strategies to identify authentic versus artificially promoted artists.
+</p>
+<div class="tech-stack">
+<span class="tech-tag">Python</span>
+<span class="tech-tag">Spotify API</span>
+<span class="tech-tag">Data Analysis</span>
+<span class="tech-tag">Pandas</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="contact" class="contact fade-in">
         <div class="section-header">
             <h2>Let's Connect</h2>
             <p>Ready to work together or discuss opportunities</p>
